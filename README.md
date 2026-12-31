@@ -10,7 +10,7 @@ Code implementation for *"Screening of the Antagonistic Activity of Potential Bi
 
 - Unified traditional ML (`RF`, `SVM`, `EXT`, `GBC`, `XGB`, `LGB`, `CAT`, `MLP`) and pure-PyTorch graph/hybrid models (`GCN`, `GAT`, `AFP`, `MPNN`, `D-MPNN`, `hyD-MPNN`, `hySVM`, `hyXGB`, `hyLGB`, `hyCAT`, consensus) under a single dependency list.
 - Added standalone utilities for applicability domain (Euclidean distance and Morgan Tanimoto similarity) and joint ML–docking screening.
-- This branch (v2) provides a streamlined, modular implementation for clear reference; for the original published code, please refer to branch v1..
+- This branch (v2) provides a streamlined, modular implementation for clear reference; for the original published code, please refer to branch v1.
 ---
 
 ## Repository Structure
