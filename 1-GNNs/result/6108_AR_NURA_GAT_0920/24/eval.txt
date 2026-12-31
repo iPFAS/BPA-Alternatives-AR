@@ -1,2 +1,0 @@
-Best val roc_auc_score: 0.8916164891153311
-Test roc_auc_score: 0.9061798593446057
